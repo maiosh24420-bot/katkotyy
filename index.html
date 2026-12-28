@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#190d13">
+  <title>أبو العيال ده يانااااس ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Password Screen -->
+  <div class="password-screen" id="passwordScreen">
+    <div class="password-box">
+      <div class="lock-icon">♡</div>
+
+      <h2>مفاجأة مخصوص ليك</h2>
+
+      <p>الموقع ده ليه حمودي واحد بس...</p>
+      <p>افتكر بقالنا قد اي مع بعض يكوكو ♥</p>
+
+      <form id="passwordForm">
+        <input
+          type="password"
+          id="passwordInput"
+          placeholder="بقالنا كام سنه يبطوطي"
+          autocomplete="off"
+          required
+        >
+
+        <button type="submit">جرب كد يكوتي ♥</button>
+      </form>
+
+      <p class="password-error" id="passwordError"></p>
+    </div>
+  </div>
+
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#home">M<span>✦</span>M</a>
+    <button class="sound-btn" id="soundToggle" type="button" aria-pressed="false">♫ <span>الصوت</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner reveal">
+        <p class="eyebrow"><span class="dot"></span> A LITTLE SURPRISE, JUST FOR YOU</p>
+        <p class="overline">حكاية صغيرة… لشخص كبير في القلب</p>
+        <h1>أبو العيال<br><span>ده يانااااس!</span></h1>
+        <p class="hero-copy">فيه كلام حلو وذكريات وأمنيات…<br>كلها متجمعة هنا مخصوص.</p>
+        <button class="main-btn" id="startBtn" type="button">افتح مفاجأتك <span>♥</span></button>
+        <div class="hero-bottom">MADE OF LITTLE MOMENTS <b>✦</b> 2026—2027</div>
+      </div>
+      <a class="scroll-cue" href="#story">انزل واكتشف <span>↓</span></a>
+    </section>
+
+    <section class="section intro reveal" id="story">
+      <p class="section-kicker">01 / A LITTLE UNIVERSE</p>
+      <h2>مش مجرد موقع يكوتي عموما اللي هيقولك بحبك قد اي بس حاجه بسيطه تبقي ذكري لينا بعد كد…<br><em>دي ذكري لحكايتنا.</em></h2>
+      <p class="section-copy">مكان ثغنن يجمع شوية تفاصيلنا الحلوة، ضحكنا ، مواقفنا ، وكلام مش بنقوله كل يوم.</p>
+      <div class="chips"><span>ضحكتنا ✦</span><span>ذكرياتنا ♡</span><span>أمنياتنا ☾</span></div>
+    </section>
+
+    <section class="section memories reveal" id="memories">
+      <p class="section-kicker">02 / THE LITTLE MOMENTS</p>
+      <h2>تفاصيل صغيرة…<br><em>بس ليها مكان كبير.</em></h2>
+      <p class="section-copy">كل ذكرى ليها حكاية… وسيبتلك مكان تكتب فيه كلامك بنفسك.</p>
+
+      <div class="memory-grid">
+        <!-- الذكرى الأولى -->
+        <article class="memory-card">
+          <img class="memory-photo" src="assets/memory-1.webp" alt="الذكرى الأولى">
+          <div class="memory-content">
+            <small>THE BEGINNING</small>
+            <h3>اول صورة اعملها لينا والصورة دي عمرها م هتتنسي</h3>
+            <p>احساسي وانا بعمل الصور دي عمره م هيتنسي بجد كان قلبي مبسوووط اووي بجد مكنتش متخيله ان فعلا في صورة هتجمعنا حتا لو هيا AI بس احساس كد ان في صورة لينا دي لوحدها حاجه توحفهه عموما هتخلينا دايما عاوزين الصورة دي تبقي حقيقة بالفعل ونتصورها مع بعض</p>
+          </div>
+        </article>
+
+        <!-- الذكرى الثانية -->
+        <article class="memory-card">
+          <video class="memory-video" controls playsinline preload="metadata">
+            <source src="assets/memory-2.mp4" type="video/mp4">
+            المتصفح لا يدعم تشغيل الفيديو.
+          </video>
+          <div class="memory-content">
+            <small>A FAVORITE MOMENT</small>
+            <h3>اول كول كان يوصل للمدة دي بس الفكرة مش هنا الفكره ف اليوم بتاع الكول نفسه</h3>
+            <p>عمري م هنسي اليوم ده قد اي كنت تعبان وهتموت وتنام وكنت مستنيني عشان تكلمني قبل م تنام وننام سوا قعدت يومها استنيتني كتير عقبال م بابا نام وكلمتني وقعدت شوية حلوين تكلمني فيهم وبعدها نمت وانت معايا اليوم ده بجد اكتر يوم حسيت قد اي انت ممكن تستناني ف اي قت وتحت اي ظرف و ان ف عز تعبك مهانش عليك تنام وتسيبني لوحدي ع قبلها كنت تعبان ومكلمتنيش كام يوم ولقيتك بتقول انك مقصر حسيت قد ااي انت فعلا فارق معاك اليوم اللي بتبعد عني فيه شوية بسبب ظروف ايوا وغصب عنك بس بتبقي حاسس انك مقصر معايا مع اني ينورعيني والله ف الوقت ده بكون هموت واخدك ف حضني بجد والله وانسيك اي تعب واي ضغط عليك ينورعيني وان كل حاجه هنعديها سواا ياعمري انت</p>
+          </div>
+        </article>
+
+        <!-- الذكرى الثالثة -->
+        <article class="memory-card memory-text-only">
+          <div class="text-memory-mark" aria-hidden="true">♡</div>
+          <div class="memory-content">
+            <small>MY FAVORITE DETAIL</small>
+            <h3>اكتر يوم حسيت كلامك جد اووي ومكنتش عارفه ارد اقول اي من فرحتي والله</h3>
+            <p>يوم م قولتلي ناوي اكلم ابوكي اليوم ده من كتر م انا مكنتش مصدقه نفسي م الفرحه مكنتش عارفه اي حاجه ف اي حاجه والله كان كل اللي نفسي فيه اشوفك قدامي واجري عليه احضنك واقولك قد ااي انا بحبك وحياتي من غيرك ملهاش معني والله اليوم ده بجد تخيلت انك فعلا كلمت بابا وجيت البيت والله من كتر الفرحه قعدت افكر ف حاجات كتير اعملها اليوم والله وان عرفتها هتقول عني هبله اكتر م انت بتقول المهم يعني اني عاوزة اقولك اني مستنيه اليوم ده بفارغ صبري والله ونفسي ييجي دلوقتي قبل بكره</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section surprises reveal" id="surprises">
+      <p class="section-kicker">03 / LITTLE SURPRISES</p>
+
+      <h2>3 مفاجآت <em>مستخبية ليك.</em></h2>
+
+      <p class="section-copy">
+        كل زرار وراه كلام مخصوص ليك... افتحهم واحدة واحدة ♥
+      </p>
+
+      <div class="surprise-grid">
+
+        <div class="surprise-card">
+          <div class="surprise-icon">♡</div>
+          <span class="surprise-number">SURPRISE 01</span>
+          <h3>انت حته من قلبي</h3>
+          <p class="surprise-message" hidden>
+            يمكن مش بعرف أقولك كل يوم قد إيه أنت غالي عندي، بس الحقيقة إنك جزء من تفاصيل كتير في حياتي. بقيت الشخص اللي مجرد وجوده بيطمن قلبي، واللي مهما كان يومي صعب، وجوده بيهون عليا حاجات كتير❤️
+          </p>
+          <button class="surprise-btn" type="button" aria-expanded="false">
+            شوف المفاجأة
+          </button>
+        </div>
+
+        <div class="surprise-card">
+          <div class="surprise-icon">✧</div>
+          <span class="surprise-number">SURPRISE 02</span>
+          <h3>أنت اختياري الحلو</h3>
+          <p class="surprise-message" hidden>
+            وسط كل الناس وكل الصدف، قلبي ارتاح ليك أنت. بحب تفاصيلك، وطريقتك، وحتى الحاجات الصغيرة اللي يمكن أنت متاخدش بالك منها. بحب إنك أنت الشخص اللي نفسي أحكيله كل حاجة، وأشاركه كل لحظة حلوة في يومي❤️
+          </p>
+          <button class="surprise-btn" type="button" aria-expanded="false">
+            شوف المفاجأة
+          </button>
+        </div>
+
+        <div class="surprise-card">
+          <div class="surprise-icon">☾</div>
+          <span class="surprise-number">SURPRISE 03</span>
+          <h3>وعد لينا</h3>
+          <p class="surprise-message" hidden>
+            نفسي ييجي اليوم اللي ربنا يكرمنا فيه، وتبقى من نصيبي، وأبصلك وأقولك: أخيرًا بقينا لبعض بالحلال. نفسي نبني بيتنا سوا، ونعيش كل الأحلام اللي اتكلمنا عنها، ونفضل سند لبعض في كل خطوة. ووعد مني، طول ما ربنا كاتب لنا نصيب مع بعض، هفضل أدعي إن أيامنا الجاية تكون أجمل من كل اللي حلمنا بيه. لحد ما ييجي اليوم اللي أقول فيه: الحمد لله إنك بقيت جوزي ونصيبي وأجمل حاجة حصلتلي ي ابو العيال❤️
+          </p>
+          <button class="surprise-btn" type="button" aria-expanded="false">
+            افتح آخر مفاجأة
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section letter-section reveal" id="letter">
+      <p class="section-kicker">04 / A NOTE FOR YOU</p>
+      <h2>جواب صغير… <em>من القلب.</em></h2>
+      <p class="section-copy">اضغط على الظرف عشان تفتح الرسالة.</p>
+
+      <button class="envelope" id="openLetter" type="button" aria-expanded="false">
+        <span class="envelope-heart">♥</span><span class="envelope-label">OPEN ME</span>
+      </button>
+
+      <article class="letter-paper" id="letterPaper" hidden>
+        <strong>ابوعيالي يانااااااس</strong>
+        <p>مش عارفة أقولك إيه ولا أبدأ منين، بس كل اللي عايزة أقولهولك إنك بقيت غالي عندي أوي، وإن وجودك في حياتي من الحاجات اللي بفرح بيها بجد. بحب تفاصيلك، وكلامنا، وضحكنا، وكل حاجة صغيرة بتجمعنا سوا.
+نفسي أشوفك دايمًا مبسوط وناجح، وتحقق كل اللي نفسك فيه، وأفضل جنبك أشجعك وأفرحلك وأكون سند ليك في كل وقت.</p>
+
+        <p>وعارف إيه أكتر حاجة بتمناها؟ إن ربنا يكرمنا ويجمعنا على خير، وتبقى من نصيبي، وساعتها نبدأ حياتنا سوا ونحقق كل الأحلام اللي اتكلمنا عنها. نفسي ييجي اليوم اللي أبصلك فيه وأقولك: الحمد لله إنك بقيت ليا، وإن كل دعوة دعيتها عشانك ربنا استجابها.</p>
+
+        <b>ربنا يديمك في حياتي، ويكتبلنا نصيب حلو مع بعض، ونفضل دايمًا لبعض ❤️
+
+نفسي تكون نصيبي وتكون حكايتنا سوا ♥</b>
+      </article>
+    </section>
+
+    <section class="finale reveal">
+      <div class="final-stars">✦　·　♡　·　✦</div>
+      <p class="section-kicker">TO MORE LAUGHTER & MORE MEMORIES</p>
+      <h2>يا رب اللي جاي<br><em>يكون أحلى وأجمل.</em></h2>
+      <p>«كل سنة وإنت أقرب لقلبي، وكل سنة وأنا بدعي ربنا يحققلك كل اللي نفسك فيه، ويخلّي أيامك كلها فرحة وراحة بال، وأكون دايمًا جزء من الحاجات الحلوة اللي بتحصل في حياتك❤️»</p>
+      <div class="signature">حمودي ابو عيااالي<span>♥</span></div>
+      <button class="replay-btn" id="replayBtn" type="button">نبدأ الحكاية من الأول ↺</button>
+    </section>
+  </main>
+
+  <footer>MADE WITH A LITTLE SPARK ✦</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
