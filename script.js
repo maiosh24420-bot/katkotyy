@@ -9,7 +9,7 @@ const toast = message => {
 };
 
 // Password Protection
-const PASSWORD = "4 ";
+const PASSWORD = "4";
 
 const passwordScreen = $("passwordScreen");
 const passwordForm = $("passwordForm");
