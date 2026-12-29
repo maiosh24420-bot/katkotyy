@@ -88,7 +88,7 @@ $("openLetter").addEventListener("click", () => {
 });
 
 // Background Music
-const song = new Audio("assets/song.mp3");
+const song = new Audio("./song.mp3");
 song.loop = true;
 
 let soundOn = false;
